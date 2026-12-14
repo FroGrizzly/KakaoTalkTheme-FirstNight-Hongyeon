@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "name": "남주의 첫날밤 · 03 홍연 (紅緣)",
+  "summary": "《남주의 첫날밤을 가져버렸다》 드라마 버전 시리즈 03 홍연(紅緣)입니다. 붉은 비단 휘장과 홍매화, 타오르는 듯한 주홍빛 한지 역광 속 홍실로 이어진 두 사람의 실루엣을 주홍·아이보리 말풍선과 결합했습니다.",
+  "tags": [
+    "남주의첫날밤",
+    "드라마",
+    "홍연",
+    "홍매화",
+    "비단",
+    "홍실",
+    "실루엣",
+    "전통",
+    "다크"
+  ],
+  "kthemePath": "ios/firstnight-hongyeon.ktheme",
+  "androidDir": "android",
+  "androidSplashPath": "android/app/src/main/theme/drawable-xxhdpi/theme_splash_image.png",
+  "previews": {
+    "icon": "previews/theme-icon.png",
+    "profile": "previews/default-profile.png",
+    "chat": "previews/chat-bg.jpg",
+    "passcode": "previews/passcode-bg.jpg",
+    "splash": "previews/splash-android.jpg"
+  },
+  "creditsPath": "CREDITS.md",
+  "visibility": "public"
+}
